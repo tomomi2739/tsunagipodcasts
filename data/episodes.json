@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-28T07:50:00+09:00",
+ "updated_at": "2026-11-29T19:45:00+09:00",
  "episodes": [
   {
    "key": "首長のホンネ#1",
@@ -564,12 +564,12 @@
    "airdate": "2026-12-18",
    "editdue": "2026-11-30",
    "editor": "野上",
-   "sheet_status": "素材格納",
-   "stage": "編集待ち",
-   "holder": "野上",
-   "basis": "シート",
-   "slack_replies": null,
-   "slack_last": ""
+   "sheet_status": "先方チェック・編集中",
+   "stage": "確認中",
+   "holder": "確認（又多・鶴崎）",
+   "basis": "Slack",
+   "slack_replies": 1,
+   "slack_last": "2026-11-29"
   },
   {
    "key": "首長のホンネ#64",
@@ -579,10 +579,10 @@
    "airdate": "2026-12-25",
    "editdue": "2026-12-06",
    "editor": "野上",
-   "sheet_status": "",
+   "sheet_status": "素材格納",
    "stage": "編集待ち",
    "holder": "野上",
-   "basis": "推定",
+   "basis": "シート",
    "slack_replies": null,
    "slack_last": ""
   },
@@ -594,10 +594,10 @@
    "airdate": "2027-01-01",
    "editdue": "2026-12-09",
    "editor": "野上",
-   "sheet_status": "",
+   "sheet_status": "素材格納",
    "stage": "編集待ち",
    "holder": "野上",
-   "basis": "推定",
+   "basis": "シート",
    "slack_replies": null,
    "slack_last": ""
   },

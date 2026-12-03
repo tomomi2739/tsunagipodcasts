@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T19:45:00+09:00",
+ "updated_at": "2026-12-03T19:45:00+09:00",
  "episodes": [
   {
    "key": "首長のホンネ#1",
@@ -520,11 +520,11 @@
    "editdue": "2026-12-29",
    "editor": "野上",
    "sheet_status": "先方チェック・編集中",
-   "stage": "配信準備",
-   "holder": "鶴崎",
+   "stage": "配信済み",
+   "holder": "",
    "basis": "Slack",
-   "slack_replies": 19,
-   "slack_last": "2026-12-02"
+   "slack_replies": 20,
+   "slack_last": "2026-12-03"
   },
   {
    "key": "コラボ収録#61",
